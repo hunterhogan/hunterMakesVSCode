@@ -16,11 +16,12 @@ Quickly add files to your `.git/info/exclude` list, allowing you to ignore files
 
 ### Toggle Problems Visibility
 
-Quickly toggle the visibility of the Problems panel with a keyboard shortcut.
+Quickly show or hide the squiggly lines that mark problems.
 
 **Usage:**
 
-- Press `Ctrl+Shift+M` to toggle the visibility of squiggly lines in editor windows.
+- Run "Toggle Problems Visibility" from the Command Palette to toggle the visibility of squiggly lines in editor windows.
+- Intended keyboard shortcut in `keybindings.json` is `Ctrl+Shift+M`.
 
 ### Reformat Trailing to Leading Commas
 

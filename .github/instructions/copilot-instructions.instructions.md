@@ -29,9 +29,8 @@ context.subscriptions.push(disposable);
 - Tests run in actual VS Code instance, not mocked environment
 
 ### Publishing
-- Two GitHub workflows: one for releases, one for general CI
+- `.github/workflows/vscode-extension.yml` tests the extension and publishes it to the VS Code Marketplace; its `on` and `if` keys say when
 - Use `npm run package` to create .vsix file locally
-- Release workflow publishes to VS Code Marketplace on tag push
 - Requires `VSCE_PAT` secret for marketplace authentication
 
 ### Linting
