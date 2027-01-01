@@ -80,12 +80,12 @@
         "@vscode/test-electron": "^3.1.0",
         "@vscode/vsce": "^4.1.1",
         "eslint": "^10.17.0",
-        "glob": "^15.0.3",
+        "glob": "^15.0.14",
         "globals": "^17.15.0",
         "mocha": "^12.0.3"
     },
     "overrides": {
-        "minimatch": "^11.0.13",
+        "minimatch": "^11.0.33",
         "glob": "$glob"
     }
 }
